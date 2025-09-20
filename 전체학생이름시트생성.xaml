@@ -1,0 +1,284 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="new엑셀시트생성" sap2010:ExpressionActivityEditor.ExpressionActivityEditor="C#" sap:VirtualizedContainerService.HintSize="678,2741" sap2010:WorkflowViewState.IdRef="ActivityBuilder_1" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:sd="clr-namespace:System.Data;assembly=System.Data.Common" xmlns:ue="clr-namespace:UiPath.Excel;assembly=UiPath.Excel.Activities" xmlns:ueab="clr-namespace:UiPath.Excel.Activities.Business;assembly=UiPath.Excel.Activities" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:uix="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <TextExpression.NamespacesForImplementation>
+    <sco:Collection x:TypeArguments="x:String">
+      <x:String>GlobalConstantsNamespace</x:String>
+      <x:String>GlobalVariablesNamespace</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>Microsoft.VisualBasic.Activities</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>System.ComponentModel</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Net.Mail</x:String>
+      <x:String>System.Reflection</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+      <x:String>System.Text</x:String>
+      <x:String>System.Windows.Markup</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>System.Xml.Serialization</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>UiPath.Excel</x:String>
+      <x:String>UiPath.Excel.Activities.Business</x:String>
+      <x:String>UiPath.Excel.Model</x:String>
+      <x:String>UiPath.Platform.ObjectLibrary</x:String>
+      <x:String>UiPath.Shared.Activities</x:String>
+      <x:String>UiPath.UIAutomationCore.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities</x:String>
+      <x:String>UiPath.UIAutomationNext.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Enums</x:String>
+      <x:String>UiPath.UIAutomationNext.Models.CV</x:String>
+      <x:String>UiPath.UIAutomationNext.Models.ExtractData</x:String>
+    </sco:Collection>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <sco:Collection x:TypeArguments="AssemblyReference">
+      <AssemblyReference>Microsoft.CSharp</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System.Data.Common</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization</AssemblyReference>
+      <AssemblyReference>System.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.ServiceModel.Activities</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities.Design</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Excel</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext</AssemblyReference>
+      <AssemblyReference>System.Drawing.Primitives</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>System.Drawing.Common</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationCore</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+      <AssemblyReference>UiPath.Mail.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Testing.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.PDF.Activities</AssemblyReference>
+      <AssemblyReference>NPOI</AssemblyReference>
+      <AssemblyReference>System.Memory.Data</AssemblyReference>
+      <AssemblyReference>System.Console</AssemblyReference>
+      <AssemblyReference>System.Configuration.ConfigurationManager</AssemblyReference>
+      <AssemblyReference>System.Security.Permissions</AssemblyReference>
+      <AssemblyReference>System.ComponentModel</AssemblyReference>
+      <AssemblyReference>System.Memory</AssemblyReference>
+      <AssemblyReference>System.Private.Uri</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.EventBasedAsync</AssemblyReference>
+      <AssemblyReference>PresentationFramework</AssemblyReference>
+      <AssemblyReference>WindowsBase</AssemblyReference>
+      <AssemblyReference>Microsoft.Win32.Primitives</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.Primitives</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.Private.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
+      <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
+      <AssemblyReference>System.Private.Xml</AssemblyReference>
+      <AssemblyReference>System.Reflection.DispatchProxy</AssemblyReference>
+      <AssemblyReference>System.Reflection.TypeExtensions</AssemblyReference>
+      <AssemblyReference>System.Reflection.Metadata</AssemblyReference>
+      <AssemblyReference>UiPath.Workflow</AssemblyReference>
+      <AssemblyReference>System.Data.SqlClient</AssemblyReference>
+    </sco:Collection>
+  </TextExpression.ReferencesForImplementation>
+  <Sequence DisplayName="new엑셀시트생성" sap:VirtualizedContainerService.HintSize="688,2676" sap2010:WorkflowViewState.IdRef="Sequence_1">
+    <Sequence.Variables>
+      <Variable x:TypeArguments="sd:DataTable" Name="all_student_name">
+        <Variable.Default>
+          <CSharpValue x:TypeArguments="sd:DataTable" sap2010:WorkflowViewState.IdRef="CSharpValue`1_1">new System.Data.DataTable();</CSharpValue>
+        </Variable.Default>
+      </Variable>
+    </Sequence.Variables>
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <uix:NApplicationCard AttachMode="ByInstance" DisplayName="Use Browser Chrome: 매쓰플랫 - 선생님용" sap:VirtualizedContainerService.HintSize="626,1788" sap2010:WorkflowViewState.IdRef="NApplicationCard_1" InteractionMode="DebuggerApi" ScopeGuid="0b667b37-b2be-43f2-b8a8-51bcd8ba7353" Version="V2">
+      <uix:NApplicationCard.Body>
+        <ActivityAction x:TypeArguments="x:Object">
+          <ActivityAction.Argument>
+            <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+          </ActivityAction.Argument>
+          <Sequence DisplayName="실행" sap:VirtualizedContainerService.HintSize="472,1571" sap2010:WorkflowViewState.IdRef="Sequence_4">
+            <Sequence.Variables>
+              <Variable x:TypeArguments="x:Boolean" Name="전체닫기버튼" />
+            </Sequence.Variables>
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+            <uix:NCheckElement DelayBefore="0" DisplayName="Check Element '전체 닫기'" sap:VirtualizedContainerService.HintSize="410,157" sap2010:WorkflowViewState.IdRef="NCheckElement_1" ScopeIdentifier="0b667b37-b2be-43f2-b8a8-51bcd8ba7353" Version="V3">
+              <uix:NCheckElement.Result>
+                <OutArgument x:TypeArguments="x:Boolean">
+                  <CSharpReference x:TypeArguments="x:Boolean" sap2010:WorkflowViewState.IdRef="CSharpReference`1_2">전체닫기버튼</CSharpReference>
+                </OutArgument>
+              </uix:NCheckElement.Result>
+              <uix:NCheckElement.Target>
+                <uix:TargetAnchorable BrowserURL="https://teacher.mathflat.com/lesson/report/grade/%EC%A4%913?yearMonth=2023-06" CvElementArea="424, 285, 67, 30" CvTextArea="435, 293, 44, 12" CvTextArgument="V*| e7" CvType="Button" DesignTimeRectangle="426, 287, 63, 27" DesignTimeScaleFactor="0.8999999761581421" ElementType="Button" FriendlyName="'전체 닫기'" FullSelectorArgument="&lt;webctrl aaname='전체 닫기' tag='BUTTON' /&gt;" FuzzySelectorArgument="&lt;webctrl aaname='전체 닫기' tag='BUTTON' type='' class=' css-3mp0o4' check:innerText='전체 닫기' /&gt;" Guid="af5a30cf-313e-4c9f-bae0-01d4643094c3" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAAEMAAAAfCAYAAAC8hnD/AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAALUSURBVGhD7Zmxa9tAFIf7P2kSBDpkjZd6MgQEGdqlIlBTsKFDKARlcRYR6FYvEVkcKLgQHDAOFC+GmzyYBIICxoIOAhNBwMuv7yk66eTIDjStDc4dfNi6k873Pr17Eskb6JY2LUNpORlRFGEymcD3/Y2H4+R41ZbK4IHxeIz7+3vMZrONh+PkeFUhqQw29VpESDhejlu2VAanTtEFmw7HLZuWoWVkaBkKWobC/5MhmqjsNiGUvnDgwT0TCONjH50TF51bgeZuBU2RnRczDRH+zhM9zBBcHKDytYNAPbeQBfMu4WUyQgGPAnJP6rAMA6V9h7678AYhZoMGDKPxKOMhioMZnn6A8d7DkIOb9tGgaxoDkXzm5xbHBozPTfR/9RME/IhknNswPrZSGcGVi3qtnlCFvVfBwUVAY8XzLuMfZcbjD9vntIgk8LDrZDISac5+CcaODYcFXnrPyzgWuT4mlpHM0bnNj8l1OFdR+n3lMiLKghL9MN8x/6YTZ4f7xcpkJMSB7Hq4jo/lYv9CRpJdvG1y4zceKoaN1piP1yHjto2Ddybssx68fRPlox4CXqS6TRLEsUl9dXiUFXJrLZWxXaa6U4mx9iz6dNE6y2+TjAi9QxPmYQ9RfLxqGXQnrG0Lzs/k/IcA/W9V1H/Q8byMaQ/OVgmlHQPW6TX1Lc+MReSLcIZPGWNuUVbcyb51ZAYRjqjAjahoqv25Ahqgd1SGWaOnAAvcKsPptuE8I0N8p6zYs1FNC6SkhaE8j2/AiQVzuwpvxLVCXr8mGYX7Oy6kyeLu2qh/amI4fRyLRm143dazmRHPW7glJAE6tbf0qCU54fzYOmVQrVDfCSRPilyKXOxLZCxjTTL8S37XKObp4y8jimUtfjlaPK8H8SQT5ln1S9eGoWUoaBkKWoaClqGgZSgUytB/HVdk6P+bKDK48QCb4tTZdDhOVQS3nIzX3rSMtAF/AFCgs08Z3pGDAAAAAElFTkSuQmCC" InformativeScreenshot="95d4aa4722f9a0ca93651e24bb09c973.png" ScopeSelectorArgument="&lt;html app='chrome.exe' title='매쓰플랫 - 선생님용' /&gt;" SearchSteps="FuzzySelector, Image, CV" Version="V2" Visibility="Interactive">
+                  <uix:TargetAnchorable.Anchors>
+                    <scg:List x:TypeArguments="uix:ITarget" Capacity="4">
+                      <uix:Target DesignTimeRectangle="414, 280, 176, 40" ElementType="CheckBox" FriendlyName="'전체 닫기등원학생'" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;div&amp;gt;main&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div' parentid='webthflat-root' tag='DIV' /&gt;" FuzzySelectorArgument="&lt;webctrl type='' parentid='webthflat-root' tag='DIV' class='css-1f76hcn' aaname='' check:innerText='전체 닫기&amp;#xD;&amp;#xA;등원학생' /&gt;" ImageBase64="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" SearchSteps="FuzzySelector, Image" />
+                    </scg:List>
+                  </uix:TargetAnchorable.Anchors>
+                </uix:TargetAnchorable>
+              </uix:NCheckElement.Target>
+            </uix:NCheckElement>
+            <If sap:VirtualizedContainerService.HintSize="410,1263" sap2010:WorkflowViewState.IdRef="If_1">
+              <If.Condition>
+                <InArgument x:TypeArguments="x:Boolean">
+                  <CSharpValue x:TypeArguments="x:Boolean" sap2010:WorkflowViewState.IdRef="CSharpValue`1_4">전체닫기버튼 == true</CSharpValue>
+                </InArgument>
+              </If.Condition>
+              <If.Then>
+                <Sequence sap:VirtualizedContainerService.HintSize="376,639" sap2010:WorkflowViewState.IdRef="Sequence_5">
+                  <sap:WorkflowViewStateService.ViewState>
+                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                    </scg:Dictionary>
+                  </sap:WorkflowViewStateService.ViewState>
+                  <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click '전체 닫기'" sap:VirtualizedContainerService.HintSize="334,157" sap2010:WorkflowViewState.IdRef="NClick_1" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="0b667b37-b2be-43f2-b8a8-51bcd8ba7353" Version="V3">
+                    <uix:NClick.Target>
+                      <uix:TargetAnchorable BrowserURL="https://teacher.mathflat.com/lesson/report/grade/%EC%A4%913?yearMonth=2023-06" CvElementArea="424, 285, 67, 30" CvTextArea="435, 293, 44, 12" CvTextArgument="V*| e7" CvType="Button" DesignTimeRectangle="426, 287, 63, 27" DesignTimeScaleFactor="0.8999999761581421" ElementType="Button" FriendlyName="'전체 닫기'" FullSelectorArgument="&lt;webctrl aaname='전체 닫기' tag='BUTTON' /&gt;" FuzzySelectorArgument="&lt;webctrl aaname='전체 닫기' tag='BUTTON' type='' class=' css-3mp0o4' check:innerText='전체 닫기' /&gt;" Guid="2bf95bf2-9472-45a2-aec9-8987c715912a" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAAEMAAAAfCAYAAAC8hnD/AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAALUSURBVGhD7Zmxa9tAFIf7P2kSBDpkjZd6MgQEGdqlIlBTsKFDKARlcRYR6FYvEVkcKLgQHDAOFC+GmzyYBIICxoIOAhNBwMuv7yk66eTIDjStDc4dfNi6k873Pr17Eskb6JY2LUNpORlRFGEymcD3/Y2H4+R41ZbK4IHxeIz7+3vMZrONh+PkeFUhqQw29VpESDhejlu2VAanTtEFmw7HLZuWoWVkaBkKWobC/5MhmqjsNiGUvnDgwT0TCONjH50TF51bgeZuBU2RnRczDRH+zhM9zBBcHKDytYNAPbeQBfMu4WUyQgGPAnJP6rAMA6V9h7678AYhZoMGDKPxKOMhioMZnn6A8d7DkIOb9tGgaxoDkXzm5xbHBozPTfR/9RME/IhknNswPrZSGcGVi3qtnlCFvVfBwUVAY8XzLuMfZcbjD9vntIgk8LDrZDISac5+CcaODYcFXnrPyzgWuT4mlpHM0bnNj8l1OFdR+n3lMiLKghL9MN8x/6YTZ4f7xcpkJMSB7Hq4jo/lYv9CRpJdvG1y4zceKoaN1piP1yHjto2Ddybssx68fRPlox4CXqS6TRLEsUl9dXiUFXJrLZWxXaa6U4mx9iz6dNE6y2+TjAi9QxPmYQ9RfLxqGXQnrG0Lzs/k/IcA/W9V1H/Q8byMaQ/OVgmlHQPW6TX1Lc+MReSLcIZPGWNuUVbcyb51ZAYRjqjAjahoqv25Ahqgd1SGWaOnAAvcKsPptuE8I0N8p6zYs1FNC6SkhaE8j2/AiQVzuwpvxLVCXr8mGYX7Oy6kyeLu2qh/amI4fRyLRm143dazmRHPW7glJAE6tbf0qCU54fzYOmVQrVDfCSRPilyKXOxLZCxjTTL8S37XKObp4y8jimUtfjlaPK8H8SQT5ln1S9eGoWUoaBkKWoaClqGgZSgUytB/HVdk6P+bKDK48QCb4tTZdDhOVQS3nIzX3rSMtAF/AFCgs08Z3pGDAAAAAElFTkSuQmCC" InformativeScreenshot="2f8b46d2b8aa9f7d5426d58ee040bfdd.png" ScopeSelectorArgument="&lt;html app='chrome.exe' title='매쓰플랫 - 선생님용' /&gt;" SearchSteps="FuzzySelector, Image, CV" Version="V2" Visibility="Interactive">
+                        <uix:TargetAnchorable.Anchors>
+                          <scg:List x:TypeArguments="uix:ITarget" Capacity="4">
+                            <uix:Target DesignTimeRectangle="414, 280, 176, 40" ElementType="CheckBox" FriendlyName="'전체 닫기등원학생'" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;div&amp;gt;main&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div' parentid='webthflat-root' tag='DIV' /&gt;" FuzzySelectorArgument="&lt;webctrl type='' parentid='webthflat-root' tag='DIV' class='css-1f76hcn' aaname='' check:innerText='전체 닫기&amp;#xD;&amp;#xA;등원학생' /&gt;" ImageBase64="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" SearchSteps="FuzzySelector, Image" />
+                          </scg:List>
+                        </uix:TargetAnchorable.Anchors>
+                      </uix:TargetAnchorable>
+                    </uix:NClick.Target>
+                  </uix:NClick>
+                  <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click '전체 열기'" sap:VirtualizedContainerService.HintSize="334,157" sap2010:WorkflowViewState.IdRef="NClick_2" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="0b667b37-b2be-43f2-b8a8-51bcd8ba7353" Version="V3">
+                    <uix:NClick.Target>
+                      <uix:TargetAnchorable BrowserURL="https://teacher.mathflat.com/lesson/report/grade/%EC%A4%913?yearMonth=2023-06" CvElementArea="424, 285, 67, 30" CvTextArea="435, 293, 44, 12" CvTextArgument="V*I g7l" CvType="Button" DesignTimeRectangle="426, 287, 63, 27" DesignTimeScaleFactor="0.8999999761581421" ElementType="Button" FriendlyName="'전체 열기'" FullSelectorArgument="&lt;webctrl aaname='전체 열기' tag='BUTTON' /&gt;" FuzzySelectorArgument="&lt;webctrl aaname='전체 열기' tag='BUTTON' type='' class=' css-3mp0o4' check:innerText='전체 열기' /&gt;" Guid="259b9936-df7f-4622-9230-29f0af15742c" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAAEMAAAAfCAYAAAC8hnD/AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAL3SURBVGhD7ZnBZyNxFMf3f5rTEHooy9JcmlMoYQ/dy0bZXBqWjaWmrOQSZa095NLRS8KSZU2JKSuXMCxziJSYEhl6GKJDyeW7701+k/ymnaSluw3p7/HV/H6/95u895n3ezPSV1A2NwVDsgSMMAwxHo/hed7Gi/PkfGWbw+CF0WiEm5sbTKfTjRfnyfnKQOYwmNRLARGL8+W8Y5vD4NJJ27Dp4rxjUzAUjIUUDEkKhqT/B8NpIL/XgCPNBT0T9TMHQTT2YJ3UYQ0dNPbyaDgLv1j+nzZM8mm0uhhcx/PL/ZN6rN9CT4MROFGw9ZMyCpqG7IFBn+swewGmvSo0rTqDcRsiuA7gnr6Dtm/Cpc/BpIsq7an2HPE3eW33ew7argF76MNtVZDLvCa4eVIOW5K/f1FH+bAsVELxbR6VXz6tpV93lf5RZcy+uNiiIETiQcdYwBDQjIMstJ0iDAZ4bq6A4eLbjoZKJxRjD819cf2VSc7WjAvetyYYIVVBlr5Ye9+Ed2lF1VH/WFjAEPJbRWh7JgbROA42LegA1icd2S9dBLc0HrVRzmjQ39yvjIQuTeS1IpojHq8DxrCNyq6O4pkN80BH7tiGzwnIx0TIqek0V4ZJVREfrWXHZDoZoF0riaNRQrUTx7QsyRD2kQ79yEa40m+5ngaD7kRhuwDjp/C/9dH9WkL5B43vwpjYMDJZZKn8C6cDmouDXRH09QDd391ULRrqTB5VnZ6hqriK554bhlDQpwD71DTl+UQD9WEf56AfWvAZYCYHo9OG8RCMuP8kRFBlf74BJwXo2yWY/bjHsNYEw6lRv6g5yfkoERHcFZ35Dw24k9la2KdHZqf5cGVEj2c+JrLknuHDOtxC/nMTbnBn71phUK+4fxcDhNw/UvY86pik9J3Ha00wvHN+10iXNUzfwwojWCtejobiyZSm84difO6Xrg2TgiFJwZCkYEhSMCQpGJJSYahfxyUY6v8mEgw2XmBSXDqbLs5TBsGWgPHSTcGYG/AXNdmkEdbefhMAAAAASUVORK5CYII=" InformativeScreenshot="d98e745f1c2fb84bf1b30faa4d34b440.png" ScopeSelectorArgument="&lt;html app='chrome.exe' title='매쓰플랫 - 선생님용' /&gt;" SearchSteps="FuzzySelector, Image, CV" Version="V2" Visibility="Interactive">
+                        <uix:TargetAnchorable.Anchors>
+                          <scg:List x:TypeArguments="uix:ITarget" Capacity="4">
+                            <uix:Target DesignTimeRectangle="414, 280, 176, 40" ElementType="CheckBox" FriendlyName="'전체 열기등원학생'" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;div&amp;gt;main&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div' parentid='webthflat-root' tag='DIV' /&gt;" FuzzySelectorArgument="&lt;webctrl type='' parentid='webthflat-root' tag='DIV' class='css-1f76hcn' aaname='' check:innerText='전체 열기&amp;#xD;&amp;#xA;등원학생' /&gt;" ImageBase64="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" SearchSteps="FuzzySelector, Image" />
+                          </scg:List>
+                        </uix:TargetAnchorable.Anchors>
+                      </uix:TargetAnchorable>
+                    </uix:NClick.Target>
+                  </uix:NClick>
+                  <uix:NExtractData AppendResults="False" ContinueOnError="True" DisplayName="Extract Table Data" ExtractDataSettings="&lt;Table xmlns:xsi='http://www.w3.org/2001/XMLSchema-instance' xmlns:xsd='http://www.w3.org/2001/XMLSchema' Type='Structured'&gt;&#xA;&#x9;&lt;Column xsi:type='DataColumn' Name='새 열 0' ReferenceName='Column0'&gt;&#xA;&#x9;&#x9;&lt;IsValidName&gt;true&lt;/IsValidName&gt;&#xA;&#x9;&#x9;&lt;ValidationErrorMessage /&gt;&#xA;&#x9;&#x9;&lt;IsExtra&gt;false&lt;/IsExtra&gt;&#xA;&#x9;&#x9;&lt;CanExtractSimilar&gt;false&lt;/CanExtractSimilar&gt;&#xA;&#x9;&#x9;&lt;Format xsi:type='TextColumnFormat' /&gt;&#xA;&#x9;&lt;/Column&gt;&#xA;&lt;/Table&gt;" ExtractMetadata="&lt;extract&gt;&lt;column exact='1' name='Column0' attr='fulltext'&gt;&lt;webctrl tag='div' /&gt;&lt;webctrl tag='div' /&gt;&lt;webctrl tag='span' idx='1' /&gt;&lt;/column&gt;&lt;/extract&gt;" sap:VirtualizedContainerService.HintSize="334,157" sap2010:WorkflowViewState.IdRef="NExtractData_1" LimitExtractionTo="None" MaximumResults="0" ScopeIdentifier="0b667b37-b2be-43f2-b8a8-51bcd8ba7353" Version="V3">
+                    <uix:NExtractData.DataTable>
+                      <InOutArgument x:TypeArguments="sd:DataTable">
+                        <CSharpReference x:TypeArguments="sd:DataTable" sap2010:WorkflowViewState.IdRef="CSharpReference`1_1">all_student_name</CSharpReference>
+                      </InOutArgument>
+                    </uix:NExtractData.DataTable>
+                    <uix:NExtractData.Target>
+                      <uix:TargetAnchorable DesignTimeRectangle="415, 321, 191, 720" DesignTimeScaleFactor="0.8999999761581421" FriendlyName="'초13 명전체출결더하기못하는요하네스출석이민…'" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;div&amp;gt;main&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div' parentid='webthflat-root' tag='DIV' /&gt;" Guid="149b4d10-8386-4f9f-ae5e-347aab4aba5f" InformativeScreenshot="07ad894bd6cda30f2c010049e05b9053.png" ScopeSelectorArgument="&lt;html app='chrome.exe' title='매쓰플랫 - 선생님용' /&gt;" SearchSteps="Selector" Version="V2" Visibility="Interactive" />
+                    </uix:NExtractData.Target>
+                  </uix:NExtractData>
+                </Sequence>
+              </If.Then>
+              <If.Else>
+                <Sequence sap:VirtualizedContainerService.HintSize="376,442" sap2010:WorkflowViewState.IdRef="Sequence_6">
+                  <sap:WorkflowViewStateService.ViewState>
+                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                    </scg:Dictionary>
+                  </sap:WorkflowViewStateService.ViewState>
+                  <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click '전체 열기'" sap:VirtualizedContainerService.HintSize="334,157" sap2010:WorkflowViewState.IdRef="NClick_3" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="0b667b37-b2be-43f2-b8a8-51bcd8ba7353" Version="V3">
+                    <uix:NClick.Target>
+                      <uix:TargetAnchorable BrowserURL="https://teacher.mathflat.com/lesson/report/grade/%EC%A4%913?yearMonth=2023-06" CvElementArea="424, 285, 67, 30" CvTextArea="435, 293, 44, 12" CvTextArgument="V*| 97" CvType="Button" DesignTimeRectangle="426, 287, 63, 27" DesignTimeScaleFactor="0.8999999761581421" ElementType="Button" FriendlyName="'전체 열기'" FullSelectorArgument="&lt;webctrl aaname='전체 열기' tag='BUTTON' /&gt;" FuzzySelectorArgument="&lt;webctrl aaname='전체 열기' tag='BUTTON' type='' class=' css-3mp0o4' check:innerText='전체 열기' /&gt;" Guid="bc7432a4-7cfa-439c-819d-82ee6e4e8ccb" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAAEMAAAAfCAYAAAC8hnD/AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAL3SURBVGhD7ZnBZyNxFMf3f5rTEHooy9JcmlMoYQ/dy0bZXBqWjaWmrOQSZa095NLRS8KSZU2JKSuXMCxziJSYEhl6GKJDyeW7701+k/ymnaSluw3p7/HV/H6/95u895n3ezPSV1A2NwVDsgSMMAwxHo/hed7Gi/PkfGWbw+CF0WiEm5sbTKfTjRfnyfnKQOYwmNRLARGL8+W8Y5vD4NJJ27Dp4rxjUzAUjIUUDEkKhqT/B8NpIL/XgCPNBT0T9TMHQTT2YJ3UYQ0dNPbyaDgLv1j+nzZM8mm0uhhcx/PL/ZN6rN9CT4MROFGw9ZMyCpqG7IFBn+swewGmvSo0rTqDcRsiuA7gnr6Dtm/Cpc/BpIsq7an2HPE3eW33ew7argF76MNtVZDLvCa4eVIOW5K/f1FH+bAsVELxbR6VXz6tpV93lf5RZcy+uNiiIETiQcdYwBDQjIMstJ0iDAZ4bq6A4eLbjoZKJxRjD819cf2VSc7WjAvetyYYIVVBlr5Ye9+Ed2lF1VH/WFjAEPJbRWh7JgbROA42LegA1icd2S9dBLc0HrVRzmjQ39yvjIQuTeS1IpojHq8DxrCNyq6O4pkN80BH7tiGzwnIx0TIqek0V4ZJVREfrWXHZDoZoF0riaNRQrUTx7QsyRD2kQ79yEa40m+5ngaD7kRhuwDjp/C/9dH9WkL5B43vwpjYMDJZZKn8C6cDmouDXRH09QDd391ULRrqTB5VnZ6hqriK554bhlDQpwD71DTl+UQD9WEf56AfWvAZYCYHo9OG8RCMuP8kRFBlf74BJwXo2yWY/bjHsNYEw6lRv6g5yfkoERHcFZ35Dw24k9la2KdHZqf5cGVEj2c+JrLknuHDOtxC/nMTbnBn71phUK+4fxcDhNw/UvY86pik9J3Ha00wvHN+10iXNUzfwwojWCtejobiyZSm84difO6Xrg2TgiFJwZCkYEhSMCQpGJJSYahfxyUY6v8mEgw2XmBSXDqbLs5TBsGWgPHSTcGYG/AXNdmkEdbefhMAAAAASUVORK5CYII=" InformativeScreenshot="d98e745f1c2fb84bf1b30faa4d34b440.png" ScopeSelectorArgument="&lt;html app='chrome.exe' title='매쓰플랫 - 선생님용' /&gt;" SearchSteps="FuzzySelector, Image, CV" Version="V2" Visibility="Interactive">
+                        <uix:TargetAnchorable.Anchors>
+                          <scg:List x:TypeArguments="uix:ITarget" Capacity="4">
+                            <uix:Target DesignTimeRectangle="414, 280, 176, 40" ElementType="CheckBox" FriendlyName="'전체 열기등원학생'" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;div&amp;gt;main&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div' parentid='webthflat-root' tag='DIV' /&gt;" FuzzySelectorArgument="&lt;webctrl type='' parentid='webthflat-root' tag='DIV' class='css-1f76hcn' aaname='' check:innerText='전체 열기&amp;#xD;&amp;#xA;등원학생' /&gt;" ImageBase64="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" SearchSteps="FuzzySelector, Image" />
+                          </scg:List>
+                        </uix:TargetAnchorable.Anchors>
+                      </uix:TargetAnchorable>
+                    </uix:NClick.Target>
+                  </uix:NClick>
+                  <uix:NExtractData AppendResults="False" ContinueOnError="True" DisplayName="Extract Table Data" ExtractDataSettings="&lt;Table xmlns:xsi='http://www.w3.org/2001/XMLSchema-instance' xmlns:xsd='http://www.w3.org/2001/XMLSchema' Type='Structured'&gt;&#xA;&#x9;&lt;Column xsi:type='DataColumn' Name='새 열 0' ReferenceName='Column0'&gt;&#xA;&#x9;&#x9;&lt;IsValidName&gt;true&lt;/IsValidName&gt;&#xA;&#x9;&#x9;&lt;ValidationErrorMessage /&gt;&#xA;&#x9;&#x9;&lt;IsExtra&gt;false&lt;/IsExtra&gt;&#xA;&#x9;&#x9;&lt;CanExtractSimilar&gt;false&lt;/CanExtractSimilar&gt;&#xA;&#x9;&#x9;&lt;Format xsi:type='TextColumnFormat' /&gt;&#xA;&#x9;&lt;/Column&gt;&#xA;&lt;/Table&gt;" ExtractMetadata="&lt;extract&gt;&lt;column exact='1' name='Column0' attr='fulltext'&gt;&lt;webctrl tag='div' /&gt;&lt;webctrl tag='div' /&gt;&lt;webctrl tag='span' idx='1' /&gt;&lt;/column&gt;&lt;/extract&gt;" sap:VirtualizedContainerService.HintSize="334,157" sap2010:WorkflowViewState.IdRef="NExtractData_2" LimitExtractionTo="None" MaximumResults="0" ScopeIdentifier="0b667b37-b2be-43f2-b8a8-51bcd8ba7353" Version="V3">
+                    <uix:NExtractData.DataTable>
+                      <InOutArgument x:TypeArguments="sd:DataTable">
+                        <CSharpReference x:TypeArguments="sd:DataTable" sap2010:WorkflowViewState.IdRef="CSharpReference`1_3">all_student_name</CSharpReference>
+                      </InOutArgument>
+                    </uix:NExtractData.DataTable>
+                    <uix:NExtractData.Target>
+                      <uix:TargetAnchorable DesignTimeRectangle="415, 321, 191, 720" DesignTimeScaleFactor="0.8999999761581421" FriendlyName="'초13 명전체출결더하기못하는요하네스출석이민…'" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;div&amp;gt;main&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div' parentid='webthflat-root' tag='DIV' /&gt;" Guid="149b4d10-8386-4f9f-ae5e-347aab4aba5f" InformativeScreenshot="07ad894bd6cda30f2c010049e05b9053.png" ScopeSelectorArgument="&lt;html app='chrome.exe' title='매쓰플랫 - 선생님용' /&gt;" SearchSteps="Selector" Version="V2" Visibility="Interactive" />
+                    </uix:NExtractData.Target>
+                  </uix:NExtractData>
+                </Sequence>
+              </If.Else>
+            </If>
+          </Sequence>
+        </ActivityAction>
+      </uix:NApplicationCard.Body>
+      <uix:NApplicationCard.TargetApp>
+        <uix:TargetApp Area="-8, -8, 1936, 1048" BrowserType="Chrome" IconBase64="iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAALEgAACxIB0t1+/AAAAKFJREFUOE9j+E8hoJ8B7//+/3//F5SDBLAaAFK8/+v//xPe/v+f8Pz/f4W7//8L3CLBgPkfgBI3UPH6z1BJNECUAfWvoRJYAEEDEu7++//++z+oDCbAa4ADULPCjF//738gwwBQwDms/v2fofMn6QaAYiB+/x+wZrIMeP8D6ILpEM1kGQACIE0wQ8gyAARghpBtAAjg0wwCBA0gBCg04P9/AMVn1LXxrXYWAAAAAElFTkSuQmCC" InformativeScreenshot="24d4ae918bda731ff7925e15c9886e46.jpg" Selector="&lt;html app='chrome.exe' title='매쓰플랫 - 선생님용' /&gt;" Title="매쓰플랫 - 선생님용" Url="https://teacher.mathflat.com/lesson/report/grade/%EC%A4%913?yearMonth=2023-06" />
+      </uix:NApplicationCard.TargetApp>
+    </uix:NApplicationCard>
+    <ueab:ExcelProcessScopeX DisplayAlerts="{x:Null}" ExistingProcessAction="{x:Null}" FileConflictResolution="{x:Null}" LaunchMethod="{x:Null}" LaunchTimeout="{x:Null}" MacroSettings="{x:Null}" ProcessMode="{x:Null}" DisplayName="Excel Process Scope" sap:VirtualizedContainerService.HintSize="626,737" sap2010:WorkflowViewState.IdRef="ExcelProcessScopeX_1" ShowExcelWindow="False">
+      <ueab:ExcelProcessScopeX.Body>
+        <ActivityAction x:TypeArguments="ui:IExcelProcess">
+          <ActivityAction.Argument>
+            <DelegateInArgument x:TypeArguments="ui:IExcelProcess" Name="ExcelProcessScopeTag" />
+          </ActivityAction.Argument>
+          <Sequence DisplayName="실행" sap:VirtualizedContainerService.HintSize="592,650" sap2010:WorkflowViewState.IdRef="Sequence_2">
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+            <ueab:ExcelApplicationCard Password="{x:Null}" ReadFormatting="{x:Null}" DisplayName="Use Excel File" sap:VirtualizedContainerService.HintSize="530,539" sap2010:WorkflowViewState.IdRef="ExcelApplicationCard_1" ResizeWindow="None" WorkbookPath="student.xlsx">
+              <ueab:ExcelApplicationCard.Body>
+                <ActivityAction x:TypeArguments="ue:IWorkbookQuickHandle">
+                  <ActivityAction.Argument>
+                    <DelegateInArgument x:TypeArguments="ue:IWorkbookQuickHandle" Name="student" />
+                  </ActivityAction.Argument>
+                  <Sequence DisplayName="실행" sap:VirtualizedContainerService.HintSize="496,270" sap2010:WorkflowViewState.IdRef="Sequence_3">
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                    <ueab:WriteRangeX DisplayName="Write DataTable to Excel" ExcludeHeaders="True" sap:VirtualizedContainerService.HintSize="434,159" sap2010:WorkflowViewState.IdRef="WriteRangeX_1" IgnoreEmptySource="False">
+                      <ueab:WriteRangeX.Destination>
+                        <InArgument x:TypeArguments="ue:IReadWriteRangeRef">
+                          <CSharpValue x:TypeArguments="ue:IReadWriteRangeRef" sap2010:WorkflowViewState.IdRef="CSharpValue`1_2">student.Sheet["전체학년 이름"]</CSharpValue>
+                        </InArgument>
+                      </ueab:WriteRangeX.Destination>
+                      <ueab:WriteRangeX.Source>
+                        <InArgument x:TypeArguments="sd:DataTable">
+                          <CSharpValue x:TypeArguments="sd:DataTable" sap2010:WorkflowViewState.IdRef="CSharpValue`1_3">all_student_name</CSharpValue>
+                        </InArgument>
+                      </ueab:WriteRangeX.Source>
+                    </ueab:WriteRangeX>
+                  </Sequence>
+                </ActivityAction>
+              </ueab:ExcelApplicationCard.Body>
+            </ueab:ExcelApplicationCard>
+          </Sequence>
+        </ActivityAction>
+      </ueab:ExcelProcessScopeX.Body>
+    </ueab:ExcelProcessScopeX>
+  </Sequence>
+</Activity>

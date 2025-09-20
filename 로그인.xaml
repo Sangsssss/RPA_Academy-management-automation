@@ -1,0 +1,110 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="로그인" sap2010:ExpressionActivityEditor.ExpressionActivityEditor="C#" sap:VirtualizedContainerService.HintSize="1202,819" sap2010:WorkflowViewState.IdRef="ActivityBuilder_1" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:uix="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <TextExpression.NamespacesForImplementation>
+    <sco:Collection x:TypeArguments="x:String">
+      <x:String>GlobalConstantsNamespace</x:String>
+      <x:String>GlobalVariablesNamespace</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>Microsoft.VisualBasic.Activities</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Net.Mail</x:String>
+      <x:String>System.Text</x:String>
+      <x:String>System.Windows.Markup</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>UiPath.Platform.ObjectLibrary</x:String>
+      <x:String>UiPath.Shared.Activities</x:String>
+      <x:String>UiPath.UIAutomationCore.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities</x:String>
+      <x:String>UiPath.UIAutomationNext.Enums</x:String>
+    </sco:Collection>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <sco:Collection x:TypeArguments="AssemblyReference">
+      <AssemblyReference>Microsoft.CSharp</AssemblyReference>
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>NPOI</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>System.ComponentModel</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>System.Configuration.ConfigurationManager</AssemblyReference>
+      <AssemblyReference>System.Console</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System.Data.Common</AssemblyReference>
+      <AssemblyReference>System.Drawing.Common</AssemblyReference>
+      <AssemblyReference>System.Drawing.Primitives</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.Memory</AssemblyReference>
+      <AssemblyReference>System.Memory.Data</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>System.Private.Uri</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization</AssemblyReference>
+      <AssemblyReference>System.Security.Permissions</AssemblyReference>
+      <AssemblyReference>System.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.ServiceModel.Activities</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Mail.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Testing.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationCore</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Workflow</AssemblyReference>
+    </sco:Collection>
+  </TextExpression.ReferencesForImplementation>
+  <Sequence DisplayName="로그인" sap:VirtualizedContainerService.HintSize="546,640" sap2010:WorkflowViewState.IdRef="Sequence_1">
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <uix:NApplicationCard AttachMode="ByInstance" DisplayName="Use Browser Chrome: 매쓰플랫 - 수학문제은행" sap:VirtualizedContainerService.HintSize="484,529" sap2010:WorkflowViewState.IdRef="NApplicationCard_1" InteractionMode="DebuggerApi" OpenMode="Always" ScopeGuid="fda4b1e9-8db9-43e9-8462-f92cddbfc603" Version="V2" WindowResize="Maximize">
+      <uix:NApplicationCard.Body>
+        <ActivityAction x:TypeArguments="x:Object">
+          <ActivityAction.Argument>
+            <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+          </ActivityAction.Argument>
+          <Sequence sap2010:Annotation.AnnotationText="로그인 정보를 사이트에서 저장해놓으면 따로 아이디 비밀번호 입력 없이 자동으로 로그인 가능" DisplayName="실행" sap:VirtualizedContainerService.HintSize="450,312" sap2010:WorkflowViewState.IdRef="Sequence_2">
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                <x:Boolean x:Key="IsAnnotationDocked">True</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+            <uix:NClick ActivateBefore="True" ClickType="Single" DelayBefore="5" DisplayName="Click '로그인'" sap:VirtualizedContainerService.HintSize="388,157" sap2010:WorkflowViewState.IdRef="NClick_1" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="fda4b1e9-8db9-43e9-8462-f92cddbfc603" Version="V3">
+              <uix:NClick.Target>
+                <uix:TargetAnchorable BrowserURL="https://www.mathflat.com/" CvElementArea="1409, 100, 67, 41" CvTextArea="1419, 112, 47, 18" CvTextArgument="2701" CvType="Button" DesignTimeRectangle="1411, 102, 64, 38" DesignTimeScaleFactor="1" ElementType="Text" FriendlyName="'로그인'" FullSelectorArgument="&lt;webctrl id='pc-login-link' tag='A' /&gt;" FuzzySelectorArgument="&lt;webctrl id='pc-login-link' tag='A' type='' class='css-1syo414' aaname='로그인' check:innerText='로그인' /&gt;" Guid="7ab85d7d-e81e-491c-a161-1c8b8f123c30" ImageBase64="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" InformativeScreenshot="7909d35e4ccedffb9267ecc43b9ad583.png" ScopeSelectorArgument="&lt;html app='chrome.exe' title='매쓰플랫 - 수학문제은행' /&gt;" SearchSteps="FuzzySelector, Image, CV" Version="V2" Visibility="Interactive" />
+              </uix:NClick.Target>
+            </uix:NClick>
+          </Sequence>
+        </ActivityAction>
+      </uix:NApplicationCard.Body>
+      <uix:NApplicationCard.TargetApp>
+        <uix:TargetApp Area="-8, -8, 1936, 1048" BrowserType="Chrome" IconBase64="iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAEaSURBVDhPpZG7SgNBFIYD8dIIYmPnO2hjHxEbEQQtxLfRykthq9YRBEVLCxsfQNBKY5bgJUYURGNEdHeT+fyH3YBkXMOuH5xm5j8fZ87k+CddBV8Gnppw+gl7DbgN4osYR6A8FYVsePkZFh9g9BqGPJiuwn0Y5do4gkYL5mvQf6XLkuoyqjFJ7BSdOIJXCQp3caMVqEYqcPwRBzpwBPW2IG4e1ujFevS030gWaIKBsnZwYTip6jCBREGvdrDgGcZ3AjbP9A0JuDtQdlLbLqh56iCkb91PKdAES48we9Qkv+qTX/PZSiOwFEstBjd8cisZBbV3w9xhmF1guXkzzOyH9EiQagc/Kb8YJnYDts8zCixW4qmS6Cr4G/gG3ArC0AHOc9gAAAAASUVORK5CYII=" InformativeScreenshot="dd4aa16f63618631724a87046516f4b5.jpg" Selector="&lt;html app='chrome.exe' title='매쓰플랫 - 수학문제은행' /&gt;" Title="매쓰플랫 - 수학문제은행" Url="https://www.mathflat.com/" />
+      </uix:NApplicationCard.TargetApp>
+    </uix:NApplicationCard>
+  </Sequence>
+</Activity>
